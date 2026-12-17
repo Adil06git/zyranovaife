@@ -1,0 +1,1 @@
+import{r as a}from"./index-gDNOZt6g.js";const c=async t=>(await a.post("/contacts",t)).data,e=async(t={})=>(await a.get("/contacts",{params:t})).data,r=async(t,s)=>(await a.patch(`/contacts/${t}/status`,{status:s})).data;export{e as f,c as s,r as u};
